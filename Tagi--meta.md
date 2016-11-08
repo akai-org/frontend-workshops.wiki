@@ -10,7 +10,7 @@ Kilka najważniejszych i najciekawszych tagów meta, które możesz wykorzystać
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
 Ten tag jest niezbędny, jeśli projektujemy stronę responsywną (dostosowującą się do rozmiaru ekranu). Informuje przeglądarki na urządzeniach mobilnych,
-że mają wyświetlać stronę na całej szerokości przestrzeni wyświetlacza, bez skalowania. 
+że mają wyświetlać stronę na całej szerokości wyświetlacza, bez skalowania. 
 
 ### Opis strony
 ```html
