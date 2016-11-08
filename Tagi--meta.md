@@ -28,4 +28,10 @@ Roboty sprawdzając ten tag chcą uzyskać dwie informacje:
 <meta name="keywords" content="abc dfg">
 ```
 
+### Odświeżanie strony po upłynięciu zadanego czasu
+```html
+<meta http-equiv="refresh" content="30; ,URL=redirect.html">
+```
+Ten tag po 30 sekundach przekieruje przeglądarkę na stronę `redirect.html`.
+
 [Więcej tutaj](https://developer.mozilla.org/pl/docs/Web/HTML/Element/meta)
