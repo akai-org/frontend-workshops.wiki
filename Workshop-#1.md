@@ -57,8 +57,19 @@ Załączamy go do naszej strony w taki sposób:
 ```
 
 ### Ciało strony
+Stronę budujemy z tagów o różnych właściwościach i przeznaczeniach.
 
 #### Nagłówki
 ```html
-<h1></h1>
-<h1></h1>
+<h1>Nagłówek 1</h1>
+<h2>Nagłówek 2</h2>
+<h3>Nagłówek 3</h3>
+<h4>Nagłówek 4</h4>
+<h5>Nagłówek 5</h5>
+<h6>Nagłówek 6</h6>
+```
+
+#### Akapit
+```html
+<p>Lorem ipsum ...</p>
+```
