@@ -1,5 +1,10 @@
 Kilka najważniejszych i najciekawszych tagów meta, które możesz wykorzystać na swojej stronie. 
 
+### Kodowanie znaków
+```html
+<meta charset=“utf-8”>
+```
+
 ### Opis strony
 ```html
 <meta name="description" content="Twój opis strony">
