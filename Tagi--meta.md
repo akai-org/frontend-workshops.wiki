@@ -34,4 +34,4 @@ Roboty sprawdzając ten tag chcą uzyskać dwie informacje:
 ```
 Ten tag po 30 sekundach przekieruje przeglądarkę na stronę `redirect.html`.
 
-[Więcej tutaj](https://developer.mozilla.org/pl/docs/Web/HTML/Element/meta)
+[Więcej w dokumentacji](https://developer.mozilla.org/pl/docs/Web/HTML/Element/meta)
