@@ -5,6 +5,13 @@ Kilka najważniejszych i najciekawszych tagów meta, które możesz wykorzystać
 <meta charset=“utf-8”>
 ```
 
+## Viewport (rozmiar okna roboczego)
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+```
+Ten tag jest niezbędny, jeśli projektujemy stronę responsywną (dostosowującą się do rozmiaru ekranu). Informuje przeglądarki na urządzeniach mobilnych,
+że mają wyświetlać stronę na całej szerokości przestrzeni wyświetlacza, bez skalowania. 
+
 ### Opis strony
 ```html
 <meta name="description" content="Twój opis strony">
