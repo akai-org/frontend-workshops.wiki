@@ -31,6 +31,7 @@ Natknęliśmy się na kolejny problem - brak polskich znaków. by temu zaradzi, 
 ```html
 <meta charset=“utf-8”>
 ```
+[Więcej o tagach meta](https://github.com/akai-org/frontend-workshops/wiki/Tagi--meta-)
 
 Nadajmy nagłówkowi trochę koloru:
 ```html
