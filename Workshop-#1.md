@@ -6,7 +6,7 @@ Aby zrozumieć tworzenie stron internetowych musimy zacząć do języka HTML.
 Struktura pliku HTML:
 ```html
 <!DOCTYPE html>
-<html>
+<html lang="pl">
   <head>
     <!-- Informacje o stronie, oraz zasobach !-->
   </head>
