@@ -5,6 +5,7 @@ Aby zrozumieć tworzenie stron internetowych musimy zacząć do języka HTML.
 
 Struktura pliku HTML:
 ```html
+<!DOCTYPE html>
 <html>
   <head>
     <!-- Informacje o stronie, oraz zasobach !-->
@@ -25,3 +26,22 @@ Struktura pliku HTML:
 
 #### Zadanie
 Uruchom edytor tekstowy, wzorując się na przed chwilą poznanych informacjach, utwórz prosty plik HTML - zapisz go jako `index.html`.
+
+Natknęliśmy się na kolejny problem - brak polskich znaków. by temu zaradzi, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
+```html
+<meta charset=“utf-8”>
+```
+
+Nadajmy nagłówkowi trochę koloru:
+```html
+<style type="text/css">
+  h1 { color: red }
+</style>
+```
+
+Stylowanie w pliku HTML nie jest dobrą praktyką. Powinniśmy przenieść nasze style do innego pliku z rozszerzeniem *.css np. `main.css`.
+
+Załączamy go do naszej strony w taki sposób:
+```html
+<link rel="stylesheet" type="text/css" href="main.css">
+```
