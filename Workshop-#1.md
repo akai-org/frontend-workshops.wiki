@@ -57,3 +57,8 @@ Załączamy go do naszej strony w taki sposób:
 ```
 
 ### Ciało strony
+
+#### Nagłówki
+```html
+<h1></h1>
+<h1></h1>
