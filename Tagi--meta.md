@@ -5,7 +5,7 @@ Kilka najważniejszych i najciekawszych tagów meta, które możesz wykorzystać
 <meta charset=“utf-8”>
 ```
 
-## Viewport (rozmiar okna roboczego)
+### Viewport (rozmiar okna roboczego)
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
