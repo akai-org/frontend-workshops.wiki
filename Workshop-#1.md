@@ -1,7 +1,10 @@
+# Notatki z Workshop #1
 > **Strona internetowa** (ang. web page) – dokument HTML udostępniony w Internecie przez serwer WWW. Po stronie hosta użytkownika, strona WWW jest otwierana i wyświetlana za pomocą przeglądarki internetowej. [...] Strony tworzy się np. za pomocą HTML5, CSS3 i JavaScript. ~[Wikipedia](https://pl.wikipedia.org/wiki/Strona_internetowa)
 
+## HyperText Markup Language
+
 Aby zrozumieć tworzenie stron internetowych musimy zacząć do języka HTML.
-> HTML (ang. HyperText Markup Language) – hipertekstowy język znaczników, obecnie szeroko wykorzystywany do tworzenia stron internetowych. HTML pozwala opisać strukturę informacji zawartych wewnątrz strony internetowej, nadając znaczenie poszczególnym fragmentom tekstu – formując hiperłącza, akapity, nagłówki, listy – oraz osadza w tekście dokumentu obiekty plikowe np. multimedia bądź elementy baz danych np. interaktywne formularze danych. ~[Wikipedia](https://pl.wikipedia.org/wiki/HTML)
+> HTML – hipertekstowy język znaczników, obecnie szeroko wykorzystywany do tworzenia stron internetowych. HTML pozwala opisać strukturę informacji zawartych wewnątrz strony internetowej, nadając znaczenie poszczególnym fragmentom tekstu – formując hiperłącza, akapity, nagłówki, listy – oraz osadza w tekście dokumentu obiekty plikowe np. multimedia bądź elementy baz danych np. interaktywne formularze danych. ~[Wikipedia](https://pl.wikipedia.org/wiki/HTML)
 
 Struktura pliku HTML:
 ```html
@@ -16,18 +19,24 @@ Struktura pliku HTML:
 </html>
 ```
 
+Utwórzmy plik o nazwie `index.html` i skopiujmy do niego powyższy kod. Teraz wypełnijmy własnym kodem sekcję nagłówkową i ciało strony.
+
+Do sekcji nagłówkowej dodaj tag `<title>`, oraz tytuł strony jako jego zawartość. Przykład: 
 ```html
 <title>Twoja nazwa strony</title>
 ```
 
+Do ciała strony dodajmy nagłówek najwyższego poziomu:
 ```html
 <h1>Twój nagłówek</h1>
 ```
+> PROTIP: na całej podstronie powinien znajdować się tylko jeden tag <h1>
 
-#### Zadanie
-Uruchom edytor tekstowy i wzorując się na przed chwilą zdobytych informacjach, utwórz prosty plik HTML - zapisz go jako `index.html`.
+Zapisujemy zmiany. Tak przygotowany plik możemy uruchomić w przeglądarce.
 
-Natknęliśmy się na kolejny problem - brak polskich znaków. by temu zaradzi, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
+### Sekcja nagłówkowa
+
+Niestety, natknęliśmy się na problem - brak polskich znaków. by temu zaradzi, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
 ```html
 <meta charset=“utf-8”>
 ```
@@ -46,3 +55,5 @@ Załączamy go do naszej strony w taki sposób:
 ```html
 <link rel="stylesheet" type="text/css" href="main.css">
 ```
+
+### Ciało strony
