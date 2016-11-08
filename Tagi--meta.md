@@ -9,6 +9,7 @@ Kilka najważniejszych i najciekawszych tagów meta, które możesz wykorzystać
 ```html
 <meta name="description" content="Twój opis strony">
 ```
+Opis powinien mieć ok. 150-160 znaków długości. Wyświetla się w wynikach wyszukiwania Google, warto zredagować go tak, żeby zachęcał do odwiedzenia naszej strony.
 
 ### Wskazówki dla robotów
 ```html
