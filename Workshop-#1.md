@@ -99,6 +99,14 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 <hr>
 ```
 
+#### Cytaty
+```html
+<blockquote>
+  Programować, albo nie programować <br />
+  Oto jest pytanie...
+</blockquote>
+```
+
 #### Blok
 ```html
 <div>
