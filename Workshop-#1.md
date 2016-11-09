@@ -56,6 +56,11 @@ Załączamy go do naszej strony w taki sposób:
 <link rel="stylesheet" type="text/css" href="main.css">
 ```
 
+Tym samym tagiem możemy również załączyć faviconę:
+```html
+<link rel="icon" href="favicon.ico" />
+```
+
 ### Ciało strony
 Stronę budujemy z tagów o różnych właściwościach i przeznaczeniach.
 
@@ -72,4 +77,17 @@ Stronę budujemy z tagów o różnych właściwościach i przeznaczeniach.
 #### Akapit
 ```html
 <p>Lorem ipsum ...</p>
+```
+
+#### Blok
+```html
+<div>
+  <p></p>
+</div>
+```
+
+### Atrybuty
+```html
+<div id="header"></div>
+<div class="blue"></div>
 ```
