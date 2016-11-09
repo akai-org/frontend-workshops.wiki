@@ -78,6 +78,26 @@ Stronę budujemy z tagów o różnych właściwościach i przeznaczeniach.
 ```html
 <p>Lorem ipsum ...</p>
 ```
+Interpreter HTML domyślnie ignoruje niektóre znaki, takie jak przełamanie lini, dlatego efektem tego kodu:
+```html
+<p>
+  Pierwsza linijka
+  Druga linijka
+</p>
+```
+będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie tagu przełamania lini:
+
+#### Przełamanie lini
+```html
+<br> 
+<!-- lub !-->
+<br />
+```
+
+#### Pozioma linia oddzielająca
+```html
+<hr>
+```
 
 #### Blok
 ```html
