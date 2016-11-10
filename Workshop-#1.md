@@ -99,12 +99,22 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 <hr>
 ```
 
-#### Cytaty
+#### Lista
 ```html
-<blockquote>
-  Programować, albo nie programować <br />
-  Oto jest pytanie...
-</blockquote>
+<ul>
+  <li>Element listy</li>
+  <li>Element listy</li>
+  <li>Element listy</li>
+</ul>
+```
+
+#### Lista numerowana
+```html
+<ol>
+  <li>Element listy</li>
+  <li>Element listy</li>
+  <li>Element listy</li>
+</ol>
 ```
 
 #### Blok
@@ -118,4 +128,50 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 ```html
 <div id="header"></div>
 <div class="blue"></div>
+```
+
+#### Obrazek
+```html
+<img src="obrazek.jpg" alt="Informacja o tym co znajduje się na obrazku" />
+```
+
+#### Hiperłącze
+```html
+<a href="www.google.com" title="Google">Kliknij tutaj aby przejść na stronę główną Google.com</a>
+```
+
+#### Cytaty
+```html
+<!-- Blok cytatu !-->
+<blockquote cite="http://akai.org.pl">
+  Programować, albo nie programować <br />
+  Oto jest pytanie...
+</blockquote>
+
+<!-- Cytat otoczony cudzysłowem !-->
+<q cite="http://akai.org.pl">
+  Programować, albo nie programować <br />
+  Oto jest pytanie...
+</q>
+```
+
+#### Tekst z białymi znakami
+Jeśli chcemy uwzględnić wielokrotne spacje, przełamania linii i wcięcia, możemy wykorzystać tag `<pre>`
+```html
+<pre>
+ ______     __  __     ______     __    
+/\  __ \   /\ \/ /    /\  __ \   /\ \   
+\ \  __ \  \ \  _"-.  \ \  __ \  \ \ \  
+ \ \_\ \_\  \ \_\ \_\  \ \_\ \_\  \ \_\ 
+  \/_/\/_/   \/_/\/_/   \/_/\/_/   \/_/                                    
+</pre>
+```
+
+#### Fragment kodu
+```html
+<code>
+  var a = 5;
+  var b = a - 2;
+  console.log(a + b * 2);
+</code>
 ```
