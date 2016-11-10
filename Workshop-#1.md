@@ -166,6 +166,7 @@ Jeśli chcemy uwzględnić wielokrotne spacje, przełamania linii i wcięcia, mo
   \/_/\/_/   \/_/\/_/   \/_/\/_/   \/_/                                    
 </pre>
 ```
+> http://patorjk.com/software/taag/#p=display&f=Sub-Zero&t=AKAI
 
 #### Fragment kodu
 ```html
