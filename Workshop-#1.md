@@ -56,9 +56,15 @@ Załączamy go do naszej strony w taki sposób:
 <link rel="stylesheet" type="text/css" href="main.css">
 ```
 
+#### Favicona
 Tym samym tagiem możemy również załączyć faviconę:
 ```html
 <link rel="icon" href="favicon.ico" />
+```
+
+#### Załączanie niestandardowych czcionek
+```html
+<link href='http://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
 ```
 
 ### Ciało strony
