@@ -42,3 +42,22 @@ selektor {
 ```
 [Aplikacja](https://developer.mozilla.org/pl/docs/Web/CSS/CSS_Colors/Color_picker_tool) pomagająca wygenerować odpowiadający nam kolor.
 
+### Zewnętrzne style
+Jeśli chcesz zacząć pisać swój własny arkusz kaskadowy pamiętaj, żeby utworzyć oddzielny plik z rozszerzeniem `*.css` i załącz go do pliku HTML:
+```html
+<link rel=”stylesheet” type=”text/css” href=“TwojaNazwaArkuszaStylow.css” />
+```
+Jeśli jednak jesteś buntownikiem i koniecznie chcesz umieścić swój styl w pliku HTML, cóż... możesz to zrobić w sekcji `<head>`:
+```html
+<head>
+  <style>
+    p {
+       font-size: 14px;
+    }
+  </style>
+</head>
+```
+lub bezpośrednio w tagu:
+```html
+<p style=" font-size: 14px "> Tekst o wielkości 14 pikseli </p>
+```
