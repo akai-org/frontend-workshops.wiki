@@ -229,4 +229,4 @@ HTML pozwala również na załączanie treści takich jak muzyka, wideo, czy inn
 <audio>, <video>, <iframe>, <source>, <object>
 ```
 
-Przejdźmy teraz do kaskadowych arkuszy stylów.
+Przejdźmy teraz do [kaskadowych arkuszy stylów](Cascading-Style-Sheets).
