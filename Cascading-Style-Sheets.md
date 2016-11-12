@@ -78,4 +78,16 @@ teraz zdefiniujmy styl dla klasy `.hot`:
   color: red;
 }
 ```
-
+W podobny sposób możemy wykorzystać inne atrybuty:
+```html
+<p id="content"> Zawartość oznaczona identyfikatorem </p>
+<a href="http://akai.org.pl"> Link prowadzący do strony głównej AKAI </p>
+```
+```css
+[id="content"] {
+   font-size: 16px;
+}
+[href="http://akai.org.pl"] {
+   color: red;
+}
+```
