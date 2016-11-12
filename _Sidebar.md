@@ -1,1 +1,1 @@
-[Workshop #1](https://github.com/akai-org/frontend-workshops/wiki/Workshop-%231)
+[Workshop #1](https://github.com/akai-org/frontend-workshops/wiki#workshop-1)
