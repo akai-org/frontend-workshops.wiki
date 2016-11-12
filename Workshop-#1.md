@@ -140,6 +140,23 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 <a href="www.google.com" title="Google">Kliknij tutaj aby przejść na stronę główną Google.com</a>
 ```
 
+#### Wyróżnianie tekstu
+```html
+<strong>Pogrubiony tekst</strong>
+<!-- Kiedyś: !-->
+<b>Pogrubiony tekst</b>
+
+<em>Kursywa</em>
+<!-- Kiedyś: !-->
+<i>Kursywa</i>
+
+<u>Podkreślenie</u>
+
+<strike>Przekreślenie</strike>
+
+<small>Pomniejszony tekst</small>
+```
+
 #### Cytaty
 ```html
 <!-- Blok cytatu !-->
