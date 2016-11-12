@@ -215,3 +215,19 @@ Nie jest dobrą praktyką przekopiowywać je stąd bezpośrednio do pliku zamias
 Kilka przykładów: &sext; &tritime; &Aopf;
 ```
 Więcej ciekawych znaków [tutaj](https://dev.w3.org/html5/html-author/charref).
+
+### Komentarze w kodzie HTML
+Zawartość tego *magicznego* tagu jest ignorowana przez interpreter przeglądarki.
+```html
+<!-- Twój komentarz !-->
+```
+Uwaga! Komentarze w kodzie HTML nie są ukryte przed odwiedzającymi - będą widoczne po wybraniu opcji `pokaż źródło`.
+
+### Załączenie zewnętrznych treści
+HTML pozwala również na załączanie treści takich jak muzyka, wideo, czy inna strona internetowa. Zainteresowanych kieruję do [Mozilla Developer Network](https://developer.mozilla.org/pl/) - najlepszej, mi znanej, dokumentacji dla frontend developera dostępnej również w języku polskim. Przydatne tagi:
+```html
+<audio>, <video>, <iframe>, <source>, <object>
+```
+
+## Cascading Style Sheets
+Przejdźmy teraz do kaskadowych arkuszy stylów.
