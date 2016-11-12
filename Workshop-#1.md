@@ -140,6 +140,8 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 <a href="www.google.com" title="Google">Kliknij tutaj aby przejść na stronę główną Google.com</a>
 ```
 
+### Kolejne przydatne tagi
+
 #### Wyróżnianie tekstu
 ```html
 <strong>Pogrubiony tekst</strong>
@@ -157,12 +159,16 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 <small>Pomniejszony tekst</small>
 ```
 
-#### Skróty
+#### Skróty i definicje
 Bywa, że na stronie chcemy użyć skróconej nazwy, która nie musi być dla wszystkich zrozumiała. Z pomocą przychodzi tag `<abbr>`:
 ```html
 <abbr title="Akademickie Koło Aplikacji Internetowych">AKAI</abbr>
 ```
 Po najechaniu na skrót wyświetli się pełna nazwa.
+Podobnie działa tag `<dfn>`, który wykorzystuje się do załączania definicji:
+```html
+<dfn title="Akademickie Koło Aplikacji Internetowych">AKAI</dfn>
+```
 
 #### Cytaty
 ```html
@@ -200,3 +206,12 @@ Jeśli chcemy uwzględnić wielokrotne spacje, przełamania linii i wcięcia, mo
   console.log(a + b * 2);
 </code>
 ```
+
+### Znaki specjalne
+Na stronach internetowych możemy korzystać ze wszystkich znaków kodowanych w UTF-8.
+Kilka przykładowych: ✶ ⨻ 𝔸
+Nie jest dobrą praktyką przekopiowywać je stąd bezpośrednio do pliku zamiast tego ten sam efekt uzyskamy przy użyciu znaku `&`:
+```html
+Kilka przykładów: &sext; &tritime; &Aopf;
+```
+Więcej ciekawych znaków [tutaj](https://dev.w3.org/html5/html-author/charref).
