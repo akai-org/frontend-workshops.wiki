@@ -61,3 +61,21 @@ lub bezpośrednio w tagu:
 ```html
 <p style=" font-size: 14px "> Tekst o wielkości 14 pikseli </p>
 ```
+
+### Klasy i identyfikatory
+No dobrze, ale co jeśli nie chcemy stylować wszystkich akapitów na stronie tylko jeden konkretny? Z pomocą przychodzą klasy. Wykorzystujemy je w pliku HTML w taki sposób:
+```html
+<div>
+  <p> Jakiś tekst </p>
+  <p class="hot"> Wyróżniony tekst </p>
+  <p> Jakiś tekst </p>
+  <p> Jakiś tekst </p>
+</div>
+```
+teraz zdefiniujmy styl dla klasy `.hot`:
+```css
+.hot {
+  color: red;
+}
+```
+
