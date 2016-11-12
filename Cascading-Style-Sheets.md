@@ -1,0 +1,44 @@
+## Cascading Style Sheets
+Kaskadowe arkusze stylów dają nam całkowitą kontrolę nad wylądem naszej strony.
+
+### Reguła CSS:
+Reguły w CSS definiuje się w taki sposób:
+```css
+selektor {
+  właściwość: wartość;
+}
+```
+Tak podana właściwość z wartością tworzy deklarację.
+
+Przykładowa reguła:
+```css
+body {
+  color: red;
+}
+```
+Przekładając na język polski: `Tekst znajdujący się w tagu <body> będzie od tej pory czerwony`.
+
+### Komentarze
+```css
+a {
+  // Twój komentarz jednolinijkowy
+
+  /*
+    Twój komentarz
+    wielolinijkowy
+  */
+}
+```
+Uwaga! Podobnie jak w języku HTML, komentarze nie są ukryte przed użytkownikami strony.
+
+### Kolory
+Kolory w CSS możemy definiować na trzy sposoby:
+```css
+selektor {
+  color: cyan; // wiele kolorów jest nazwanych i można je wykorzystać w szybkim prototypowaniu
+  color: rgb(0,0,255); // kolor możemy podać w formacie rgb, jest to jednak mało wydajne
+  color: #0000ff; // najlepszym sposobem jest podanie koloru w formacie szesnastkowym
+}
+```
+[Aplikacja](https://developer.mozilla.org/pl/docs/Web/CSS/CSS_Colors/Color_picker_tool) pomagająca wygenerować odpowiadający nam kolor.
+
