@@ -30,7 +30,7 @@ Do ciała strony dodajmy nagłówek najwyższego poziomu:
 ```html
 <h1>Twój nagłówek</h1>
 ```
-> PROTIP: na całej podstronie powinien znajdować się tylko jeden tag <h1>
+> PROTIP: na całej podstronie powinien znajdować się tylko jeden taki tag `<h1>`
 
 Zapisujemy zmiany. Tak przygotowany plik możemy uruchomić w przeglądarce.
 
@@ -156,6 +156,13 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 
 <small>Pomniejszony tekst</small>
 ```
+
+#### Skróty
+Bywa, że na stronie chcemy użyć skróconej nazwy, która nie musi być dla wszystkich zrozumiała. Z pomocą przychodzi tag `<abbr>`:
+```html
+<abbr title="Akademickie Koło Aplikacji Internetowych">AKAI</abbr>
+```
+Po najechaniu na skrót wyświetli się pełna nazwa.
 
 #### Cytaty
 ```html
