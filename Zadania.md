@@ -35,3 +35,6 @@ W późniejszych etapach przydadzą się również:
 * Utwórz pasek nawigacji
 * Utwórz odnośniki do stron społecznościowych
 
+### Zadanie 6 - animacje
+* Dodaj animację zmiany koloru po najechaniu na linki
+* Spraw by animacja zmiany koloru była płynna
