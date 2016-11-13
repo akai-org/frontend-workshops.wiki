@@ -17,17 +17,17 @@ W późniejszych etapach przydadzą się również:
 * Uruchom plik `index.html` w swojej przeglądarce internetowej.
 
 ### Zadanie 2 - przygotowanie struktury strony internetowej
-* Przemyśl jakie informacje mogłyby znaleźć się na Twojej stronie
-* Uzupełnij sekcję `<head>` nie zapominając o tagach [<meta>](Tagi meta)
+* Przemyśl, jakie informacje mogłyby znaleźć się na Twojej stronie
+* Uzupełnij sekcję `<head>`, nie zapominając o tagach [<meta>](Tagi meta)
 
 ### Zadanie 3 - stylowanie sekcji powitalnej
-* Czas sprawić by strona jakoś wyglądała. Możesz wzorować się na [tym layoucie](Layout)
+* Czas sprawić, by strona jakoś wyglądała. Możesz wzorować się na [tym layoucie](Layout)
 * Zapoznaj się z właściwościami: `margin, padding, border`
 * Zapoznaj się z właściwościami stylowania tekstów
 
 ### Zadanie 4 - obrazki
 * Pobierz z legalnego źródła grafiki, które umieścisz na swojej stronie
-* Wykorzystaj właściwość `background` by wstawić swoją grafikę w tle pierwszej sekcji
+* Wykorzystaj właściwość `background`, by wstawić swoją grafikę w tle pierwszej sekcji
 * Dodaj obrazek do sekcji "O mnie"
 
 ### Zadanie 5 - hiperłącza
@@ -37,7 +37,7 @@ W późniejszych etapach przydadzą się również:
 
 ### Zadanie 6 - animacje
 * Dodaj animację zmiany koloru po najechaniu na linki
-* Spraw by animacja zmiany koloru była płynna
+* Spraw, by animacja zmiany koloru była płynna
 
 ### Zadanie 7 - pozycjonowanie
-* 'Przyklej' nawigację tak aby była widoczna również przy scollowaniu strony
+* 'Przyklej' nawigację tak, aby była widoczna również przy scollowaniu strony
