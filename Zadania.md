@@ -22,7 +22,16 @@ W późniejszych etapach przydadzą się również:
 
 ### Zadanie 3 - stylowanie sekcji powitalnej
 * Czas sprawić by strona jakoś wyglądała. Możesz wzorować się na [tym layoucie](Layout)
-* Stylowanie sekcji powitalnej: teksty, pozycjonowanie i przycisk
+* Zapoznaj się z właściwościami: `margin, padding, border`
+* Zapoznaj się z właściwościami stylowania tekstów
 
-### Zadanie 4 - stylowanie sekcji 'o mnie'
+### Zadanie 4 - obrazki
+* Pobierz z legalnego źródła grafiki, które umieścisz na swojej stronie
+* Wykorzystaj właściwość `background` by wstawić swoją grafikę w tle pierwszej sekcji
+* Dodaj obrazek do sekcji "O mnie"
+
+### Zadanie 5 - hiperłącza
+* Utwórz drugi plik HTML i połącz go z pierwszym przy użyciu hiperłączy
+* Utwórz pasek nawigacji
+* Utwórz odnośniki do stron społecznościowych
 
