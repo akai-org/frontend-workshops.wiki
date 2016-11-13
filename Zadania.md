@@ -5,6 +5,7 @@ Upewnij się, że posiadasz / zainstaluj edytor tekstu, w którym będzie się w
 * [Atom](https://atom.io/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [Sublime Text 3](https://www.sublimetext.com/3)
+
 W późniejszych etapach przydadzą się również:
 * [Node.js](https://nodejs.org/en/)
 * (dla użytkowników systemu Windows: )[Cmder](http://cmder.net/)
