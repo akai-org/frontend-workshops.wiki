@@ -8,7 +8,7 @@ Struktura pliku HTML:
 <!DOCTYPE html>
 <html lang="pl">
   <head>
-    <!-- Informacje o stronie, oraz zasobach -->
+    <!-- Informacje o stronie oraz zasobach -->
   </head>
   <body>
     <!-- Opis struktury strony internetowej -->
@@ -146,6 +146,7 @@ Podstawową różnicą między klasą a identyfikatorem jest taka, że na stroni
 ```html
 <div id="header">I am the only header on the page</div>
 <div class="blue">I am blue</div>
+<div class="blue">I'm also blue</div>
 <div class="important">I am important</div>
 <div class="blue important">Why not both?</div>
 ```
@@ -177,7 +178,7 @@ Bywa, że na stronie chcemy użyć skróconej nazwy, która nie musi być dla ws
 Po najechaniu na skrót wyświetli się pełna nazwa.
 Podobnie działa tag `<dfn>`, który wykorzystuje się do załączania definicji:
 ```html
-<dfn title="Akademickie Koło Aplikacji Internetowych">AKAI</dfn>
+<dfn>Logika</dfn> to nauka o sposobach jasnego i ścisłego formułowania myśli.
 ```
 
 #### Cytaty
