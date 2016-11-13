@@ -141,9 +141,13 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 Każdy znacznik ma swój zestaw atrybutów, które określają jego właściwości.
 Szczególnymi atrybutami, dostępnymi w każdym tagu są: klasa (`class`) i identyfikator (`id`).
 Wykorzystujemy je przy pisaniu stylów.
+
+Podstawową różnicą między klasą a identyfikatorem jest taka, że na stronie można umieścić co najwyżej **jeden** element o danym identyfikatorze, a dowolną liczbę elementów z taką samą klasą. Znacznik może mieć kilka klas na raz, wtedy oddzielamy je spacją.
 ```html
-<div id="header"></div>
-<div class="blue"></div>
+<div id="header">I am the only header on the page</div>
+<div class="blue">I am blue</div>
+<div class="important">I am important</div>
+<div class="blue important">Why not both?</div>
 ```
 
 ### Kolejne przydatne tagi
