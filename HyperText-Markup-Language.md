@@ -183,7 +183,7 @@ Podobnie działa tag `<dfn>`, który wykorzystuje się do załączania definicji
 
 #### Cytaty
 ```html
-<!-- Blok cytatu !-->
+<!-- Blok cytatu -->
 <blockquote cite="http://akai.org.pl">
   Programować, albo nie programować <br />
   Oto jest pytanie...
