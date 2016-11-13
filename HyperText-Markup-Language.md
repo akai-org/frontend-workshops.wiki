@@ -140,6 +140,7 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 ### Atrybuty
 Każdy znacznik ma swój zestaw atrybutów, które określają jego właściwości.
 Szczególnymi atrybutami, dostępnymi w każdym tagu są: klasa (`class`) i identyfikator (`id`).
+Wykorzystujemy je przy pisaniu stylów.
 ```html
 <div id="header"></div>
 <div class="blue"></div>
