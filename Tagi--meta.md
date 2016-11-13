@@ -18,14 +18,6 @@ Ten tag jest niezbędny, jeśli projektujemy stronę responsywną (dostosowują
 ```
 Opis powinien mieć ok. 150-160 znaków długości. Wyświetla się w wynikach wyszukiwania Google, warto zredagować go tak, żeby zachęcał do odwiedzenia naszej strony.
 
-### Wskazówki dla robotów
-```html
-<meta name="robots" content="index, follow">
-```
-Roboty sprawdzając ten tag chcą uzyskać dwie informacje: 
-- Czy powinny indeksować tą stronę (`index`/`noindex`) - czy strona powinna być widoczna w wyszukiwarce. 
-- Czy powinny podążać dalej znalezionymi na stronie odnośnikami (`follow`/`nofollow`)
-
 ### Autor strony
 ```html
 <meta name="author" content="Jan Kowalski">
@@ -42,4 +34,27 @@ Roboty sprawdzając ten tag chcą uzyskać dwie informacje:
 ```
 Ten tag po 30 sekundach przekieruje przeglądarkę na stronę `redirect.html`.
 
+### Wskazówki dla robotów
+```html
+<meta name="robots" content="index, follow">
+```
+Roboty sprawdzając ten tag chcą uzyskać dwie informacje: 
+- Czy powinny indeksować tą stronę (`index`/`noindex`) - czy strona powinna być widoczna w wyszukiwarce. 
+- Czy powinny podążać dalej znalezionymi na stronie odnośnikami (`follow`/`nofollow`)
+
+### Favicon - ikona strony
+```html
+<link rel="icon" href="ikona.png" />
+```
+
+### Dodatkowe
+```html
+<meta name=”theme-color” content=”#880000”>
+```
+Kolor belki tytułowej, np. w Chrome na Androidzie
+
+[Open Graph Protocol](http://ogp.me/) - wyświetla odpowiednie informacje ze strony po udostępnieniu jej na Facebooku
+
 [Więcej w dokumentacji](https://developer.mozilla.org/pl/docs/Web/HTML/Element/meta)
+
+
