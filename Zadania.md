@@ -39,5 +39,18 @@ W późniejszych etapach przydadzą się również:
 * Dodaj animację zmiany koloru po najechaniu na linki
 * Spraw, by animacja zmiany koloru była płynna
 
-### Zadanie 7 - pozycjonowanie
+### Zadanie 7 - pozycjonowanie stałe i względne
 * 'Przyklej' nawigację tak, aby była widoczna również przy scollowaniu strony
+* Ściągnij ikonkę Facebooka
+* Umieść tę ikonkę Facebooka na wysokości połowy strony i przyklejeniem jej do lewej strony
+* Po najechaniu na nią, ikonka powinna płynnie przesuwać się po osi x w prawo o 10/15px
+* Po “wyjechaniu” myszką z tego miejsca ikonka równie płynnie ma wrócić na swoje miejsce początkowe
+
+### Zadanie 8 - edycja obrazka:
+* Spraw, by obrazek dodany do strony miał kształt koła
+* Dodaj do niego cień
+* Dodaj kreatywny efekt po najechaniu na obrazek (np.: jego obrót, przyciemnienie, pojawienie się napisu)
+
+### Zadanie 9 - Ukrywanie sekcji w wersji na telefony
+* Spraw, aby dowolnie wybrana sekcja strony nie wyświetlała się na małych ekranach
+* Podpowiedź: media-query oraz css - display:none;
