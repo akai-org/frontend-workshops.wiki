@@ -8,7 +8,7 @@ Upewnij się, że posiadasz / zainstaluj edytor tekstu, w którym będzie się w
 
 W późniejszych etapach przydadzą się również:
 * [Node.js](https://nodejs.org/en/)
-* (dla użytkowników systemu Windows: )[Cmder](http://cmder.net/)
+* [Cmder](http://cmder.net/) (dla użytkowników systemu Windows)
 
 ### Zadanie 1 - przygotowanie projektu
 * Utwórz folder, w którym chcesz stworzyć swój projekt
