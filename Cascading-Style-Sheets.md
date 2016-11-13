@@ -93,6 +93,7 @@ W podobny sposób możemy wykorzystać inne atrybuty:
 
 ### Marginesy
 ![Box model](https://www.w3.org/TR/CSS2/images/boxdim.png)
+
 Aby poprawić czytelność strony stosuje się marginesy:
 ```css
 div {
