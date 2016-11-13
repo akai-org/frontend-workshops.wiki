@@ -39,7 +39,7 @@ selektor {
   color: #0000ff; /* najlepszym sposobem jest podanie koloru w formacie szesnastkowym */
 }
 ```
-[Aplikacja](https://developer.mozilla.org/pl/docs/Web/CSS/CSS_Colors/Color_picker_tool) pomagająca wygenerować odpowiadający nam kolor.
+[Aplikacja](https://color.adobe.com/pl/) i [druga](https://developer.mozilla.org/pl/docs/Web/CSS/CSS_Colors/Color_picker_tool) pomagające wygenerować odpowiadający nam kolor.
 
 ### Zewnętrzne style
 Jeśli chcesz zacząć pisać swój własny arkusz kaskadowy pamiętaj, żeby utworzyć oddzielny plik z rozszerzeniem `*.css` i załącz go do pliku HTML:
