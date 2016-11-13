@@ -1,5 +1,5 @@
 ## Cascading Style Sheets
-Kaskadowe arkusze stylów dają nam całkowitą kontrolę nad wylądem naszej strony.
+Kaskadowe arkusze stylów dają nam całkowitą kontrolę nad wyglądem naszej strony.
 
 ### Reguła CSS:
 Reguły w CSS definiuje się w taki sposób:
@@ -21,8 +21,6 @@ Przekładając na język polski: `Tekst znajdujący się w tagu <body> będzie o
 ### Komentarze
 ```css
 a {
-  // Twój komentarz jednolinijkowy
-
   /*
     Twój komentarz
     wielolinijkowy
@@ -32,12 +30,13 @@ a {
 Uwaga! Podobnie jak w języku HTML, komentarze nie są ukryte przed użytkownikami strony.
 
 ### Kolory
-Kolory w CSS możemy definiować na trzy sposoby:
+Kolory w CSS możemy definiować na wiele sposobów:
 ```css
 selektor {
-  color: cyan; // wiele kolorów jest nazwanych i można je wykorzystać w szybkim prototypowaniu
-  color: rgb(0,0,255); // kolor możemy podać w formacie rgb, jest to jednak mało wydajne
-  color: #0000ff; // najlepszym sposobem jest podanie koloru w formacie szesnastkowym
+  color: cyan; /* wiele kolorów jest nazwanych i można je wykorzystać w szybkim prototypowaniu */
+  color: rgb(0, 0, 255); /* kolor możemy podać w formacie RGB, jest to jednak mało wydajne */
+  color: hsl(0, 100%, 50%); /* dostępna jest też przestrzeń kolorów HSL (odcień, nasycenie, jasność) */ 
+  color: #0000ff; /* najlepszym sposobem jest podanie koloru w formacie szesnastkowym */
 }
 ```
 [Aplikacja](https://developer.mozilla.org/pl/docs/Web/CSS/CSS_Colors/Color_picker_tool) pomagająca wygenerować odpowiadający nam kolor.
@@ -59,17 +58,17 @@ Jeśli jednak jesteś buntownikiem i koniecznie chcesz umieścić swój styl w p
 ```
 lub bezpośrednio w tagu:
 ```html
-<p style=" font-size: 14px "> Tekst o wielkości 14 pikseli </p>
+<p style="font-size: 14px"> Tekst o wielkości 14 pikseli </p>
 ```
 
 ### Klasy i identyfikatory
 No dobrze, ale co jeśli nie chcemy stylować wszystkich akapitów na stronie tylko jeden konkretny? Z pomocą przychodzą klasy. Wykorzystujemy je w pliku HTML w taki sposób:
 ```html
 <div>
-  <p> Jakiś tekst </p>
-  <p class="hot"> Wyróżniony tekst </p>
-  <p> Jakiś tekst </p>
-  <p> Jakiś tekst </p>
+  <p>Jakiś tekst</p>
+  <p class="hot">Wyróżniony tekst</p>
+  <p>Jakiś tekst</p>
+  <p>Jakiś tekst</p>
 </div>
 ```
 teraz zdefiniujmy styl dla klasy `.hot`:
