@@ -12,7 +12,7 @@ W późniejszych etapach przydadzą się również:
 ### Zadanie 1 - przygotowanie projektu
 * Utwórz folder, w którym chcesz stworzyć swój projekt
 * W ulubionym edytorze utwórz trzy puste pliki: `index.html`, `style.css`, `scripts.js`
-* Korzystając z [dokumentu](HyperText Markup Language) utwórz prosty szkielet strony intenretowej.
+* Korzystając z [dokumentu](HyperText Markup Language) utwórz prosty szkielet strony internetowej.
 * Uruchom plik `index.html` w swojej przeglądarce internetowej.
 
 ### Zadanie 2 - przygotowanie struktury strony internetowej
@@ -20,6 +20,7 @@ W późniejszych etapach przydadzą się również:
 * Uzupełnij sekcję `<head>` nie zapominając o tagach [<meta>](Tagi meta)
 
 ### Zadanie 3 - stylowanie sekcji powitalnej
+* Czas sprawić by strona jakoś wyglądała. Możesz wzorować się na [tym layoucie](Layout)
 
 ### Zadanie 4 - stylowanie sekcji 'o mnie'
 
