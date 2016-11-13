@@ -8,10 +8,10 @@ Struktura pliku HTML:
 <!DOCTYPE html>
 <html lang="pl">
   <head>
-    <!-- Informacje o stronie, oraz zasobach !-->
+    <!-- Informacje o stronie, oraz zasobach -->
   </head>
   <body>
-    <!-- Opis struktury strony internetowej !-->
+    <!-- Opis struktury strony internetowej -->
   </body>
 </html>
 ```
@@ -33,9 +33,9 @@ Zapisujemy zmiany. Tak przygotowany plik możemy uruchomić w przeglądarce.
 
 ### Sekcja nagłówkowa
 
-Niestety, natknęliśmy się na problem - brak polskich znaków. by temu zaradzić, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
+Niestety, natknęliśmy się na problem: brak polskich znaków. Aby temu zaradzić, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
 ```html
-<meta charset=“utf-8”>
+<meta charset="utf-8">
 ```
 [Więcej o tagach meta](Tagi meta)
 
@@ -93,7 +93,7 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 #### Przełamanie linii
 ```html
 <br> 
-<!-- lub !-->
+<!-- lub -->
 <br />
 ```
 
