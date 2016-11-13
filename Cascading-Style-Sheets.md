@@ -92,10 +92,29 @@ W podobny sposób możemy wykorzystać inne atrybuty:
 ```
 
 ### Marginesy
-Aby poprawić czytelność strony stosuje się marginesy - zewnętrzne :
+![](https://raw.githubusercontent.com/akai-org/frontend-workshops/master/docs/MarginBorderPaddingContent.png)
+Aby poprawić czytelność strony stosuje się marginesy:
 ```css
+div {
   margin-top: 25px; 
   margin-left: 10px;
   margin-right: 15px;
   margin-bottom: 30px;
+}
+```
+Teraz możemy otoczyć nasz tag ramką:
+```css
+div {
+  border: 1px solid red;
+    /* szerokość, styl, kolor */
+}
+```
+Może okazać się teraz, że zawartość jest zbyt blisko ramki, możemy odsunąć ją przy użyciu właściwości padding:
+```css
+div {
+  padding-top: 25px; 
+  padding-left: 10px;
+  padding-right: 15px;
+  padding-bottom: 30px;
+}
 ```
