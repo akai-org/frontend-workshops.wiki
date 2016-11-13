@@ -39,31 +39,6 @@ Niestety natknęliśmy się na problem: brak polskich znaków. Aby temu zaradzi�
 ```
 [Więcej o tagach meta](Tagi meta)
 
-Nadajmy nagłówkowi trochę koloru:
-```html
-<style type="text/css">
-  h1 { color: red }
-</style>
-```
-
-Stylowanie w pliku HTML nie jest dobrą praktyką. Powinniśmy przenieść nasze style do innego pliku z rozszerzeniem *.css np. `main.css`.
-
-Załączamy go do naszej strony w taki sposób:
-```html
-<link rel="stylesheet" type="text/css" href="main.css">
-```
-
-#### Favicona
-Tym samym tagiem możemy również załączyć faviconę:
-```html
-<link rel="icon" href="favicon.ico" />
-```
-
-#### Załączanie niestandardowych czcionek
-```html
-<link href='http://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
-```
-
 ### Ciało strony
 Stronę budujemy z tagów o różnych właściwościach i przeznaczeniach.
 
@@ -120,54 +95,14 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 </ol>
 ```
 
-#### Blok
-```html
-<div>
-  <p></p>
-</div>
-```
-
-#### Obrazek
-```html
-<img src="obrazek.jpg" alt="Informacja o tym co znajduje się na obrazku" />
-```
-
 #### Hiperłącze
 ```html
 <a href="www.google.com" title="Google">Kliknij tutaj aby przejść na stronę główną Google.com</a>
 ```
 
-### Atrybuty
-Każdy znacznik ma swój zestaw atrybutów, które określają jego właściwości.
-Szczególnymi atrybutami, dostępnymi w każdym tagu są: klasa (`class`) i identyfikator (`id`).
-Wykorzystujemy je przy pisaniu stylów.
-
-Podstawową różnicą między klasą a identyfikatorem jest taka, że na stronie można umieścić co najwyżej **jeden** element o danym identyfikatorze, a dowolną liczbę elementów z taką samą klasą. Znacznik może mieć kilka klas na raz, wtedy oddzielamy je spacją.
+#### Obrazek
 ```html
-<div id="header">I am the only header on the page</div>
-<div class="blue">I am blue</div>
-<div class="blue">I'm also blue</div>
-<div class="important">I am important</div>
-<div class="blue important">Why not both?</div>
-```
-
-### Kolejne przydatne tagi
-
-#### Wyróżnianie tekstu
-```html
-<strong>Pogrubiony tekst</strong>
-<!-- Kiedyś: -->
-<b>Pogrubiony tekst</b>
-
-<em>Kursywa</em>
-<!-- Kiedyś: -->
-<i>Kursywa</i>
-
-<u>Podkreślenie</u>
-
-<strike>Przekreślenie</strike>
-
-<small>Pomniejszony tekst</small>
+<img src="obrazek.jpg" alt="Informacja o tym co znajduje się na obrazku" />
 ```
 
 #### Skróty i definicje
@@ -211,11 +146,7 @@ Jeśli chcemy uwzględnić wielokrotne spacje, przełamania linii i wcięcia, mo
 
 #### Fragment kodu
 ```html
-<code>
-  var a = 5;
-  var b = a - 2;
-  console.log(a + b * 2);
-</code>
+Do zwracania wartości z funkcji służy słowo kluczowe <code>return</code>.
 ```
 
 ### Znaki specjalne
@@ -244,5 +175,55 @@ HTML pozwala również na załączanie treści takich jak muzyka, wideo, czy inn
 ```html
 <audio>, <video>, <iframe>, <source>, <object>
 ```
+
+### Grupowanie
+Znaczniki div i span nic nie oznaczają i same z siebie nie wpływają na wygląd strony.
+Stosujemy je, żeby zastosować do elementów wspólne style.
+```html
+<div>
+  Wewnątrz bloku div można umieścić dowolne elementy,
+  którym potem przypiszemy style CSS.
+</div>
+
+Do grupowania <span>fragmentów tekstu</span> służy znacznik span.
+```
+
+### Atrybuty
+Każdy znacznik ma swój zestaw atrybutów, które określają jego właściwości.
+Szczególnymi atrybutami, dostępnymi w każdym tagu są: klasa (`class`) i identyfikator (`id`).
+Wykorzystujemy je przy pisaniu stylów.
+
+Podstawową różnicą między klasą a identyfikatorem jest taka, że na stronie można umieścić co najwyżej **jeden** element o danym identyfikatorze, a dowolną liczbę elementów z taką samą klasą. Znacznik może mieć kilka klas na raz, wtedy oddzielamy je spacją.
+```html
+<div id="header">To jest nagłówek</div>
+<div class="blue">To jest niebieskie</div>
+<div class="blue">To też jest niebieskie</div>
+<div class="important">To jest ważne</div>
+<div class="blue important">To jest ważne i niebieskie</div>
+<div id="sidebar" class="left">Można użyć jednocześnie klasy i identyfikatora</div>
+```
+
+### Semantyka
+Znaczniki semantyczne to takie, które informują, jaki rodzaj treści zawierają.
+Używanie ich nie zmienia nic w warstwie wizualnej, ale wspomaga m. in. wyszukiwarki i czytniki ekranowe.
+
+```html
+<nav>Nawigacja</nav>
+<header>Nagłówek</header>
+<footer>Stopka</footer>
+<article>Artykuł</article>
+<aside>Element poboczny</aside>
+<section>Sekcja</section>
+```
+[Jaki blok wybrać?](http://html5doctor.com/downloads/h5d-sectioning-flowchart.png)
+
+#### Wyróżnianie tekstu
+```html
+<strong>To jest ważne (wyświetlane pogrubioną czcionką)</strong>
+<em>To jest zaakcentowane (ang. emphasis, wyświetlane kursywą)</em>
+<small>To jest mało ważne (wyświetlane małą czcionką)</small>
+```
+Uwaga: te znaczniki nie informują bezpośrednio o wyglądzie, tylko o charakterze tekstu w nich zawartych.
+Sposób wyświetlania możemy dowolnie ustawić w arkuszu stylów.
 
 Przejdźmy teraz do [kaskadowych arkuszy stylów](Cascading-Style-Sheets).
