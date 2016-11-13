@@ -38,3 +38,6 @@ W późniejszych etapach przydadzą się również:
 ### Zadanie 6 - animacje
 * Dodaj animację zmiany koloru po najechaniu na linki
 * Spraw by animacja zmiany koloru była płynna
+
+### Zadanie 7 - pozycjonowanie
+* 'Przyklej' nawigację tak aby była widoczna również przy scollowaniu strony
