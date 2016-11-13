@@ -22,6 +22,7 @@ W późniejszych etapach przydadzą się również:
 
 ### Zadanie 3 - stylowanie sekcji powitalnej
 * Czas sprawić by strona jakoś wyglądała. Możesz wzorować się na [tym layoucie](Layout)
+* Stylowanie sekcji powitalnej: teksty, pozycjonowanie i przycisk
 
 ### Zadanie 4 - stylowanie sekcji 'o mnie'
 
