@@ -1,6 +1,6 @@
 ## HyperText Markup Language
 
-Aby zrozumieć tworzenie stron internetowych musimy zacząć do języka HTML.
+Aby zrozumieć tworzenie stron internetowych, musimy zacząć do języka HTML.
 > HTML – hipertekstowy język znaczników, obecnie szeroko wykorzystywany do tworzenia stron internetowych. HTML pozwala opisać strukturę informacji zawartych wewnątrz strony internetowej, nadając znaczenie poszczególnym fragmentom tekstu – formując hiperłącza, akapity, nagłówki, listy – oraz osadza w tekście dokumentu obiekty plikowe np. multimedia bądź elementy baz danych np. interaktywne formularze danych. ~[Wikipedia](https://pl.wikipedia.org/wiki/HTML)
 
 Struktura pliku HTML:
@@ -18,7 +18,7 @@ Struktura pliku HTML:
 
 Utwórzmy plik o nazwie `index.html` i skopiujmy do niego powyższy kod. Teraz wypełnijmy własnym kodem sekcję nagłówkową i ciało strony.
 
-Do sekcji nagłówkowej dodaj tag `<title>`, oraz tytuł strony jako jego zawartość. Przykład: 
+Do sekcji nagłówkowej dodaj tag `<title>` oraz tytuł strony jako jego zawartość. Przykład: 
 ```html
 <title>Twoja nazwa strony</title>
 ```
@@ -33,7 +33,7 @@ Zapisujemy zmiany. Tak przygotowany plik możemy uruchomić w przeglądarce.
 
 ### Sekcja nagłówkowa
 
-Niestety, natknęliśmy się na problem: brak polskich znaków. Aby temu zaradzić, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
+Niestety natknęliśmy się na problem: brak polskich znaków. Aby temu zaradzić, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
 ```html
 <meta charset="utf-8">
 ```
