@@ -222,10 +222,11 @@ Na stronach internetowych możemy korzystać ze wszystkich znaków kodowanych w 
 Kilka przykładowych: ✶ ⨻ 𝔸
 Nie jest dobrą praktyką przekopiowywać je stąd bezpośrednio do pliku. Ten sam efekt uzyskamy, wpisując tzw. encje (ang. _entities_), czyli kody zaczynające się od `&`. Zauważ, że znak & też trzeba wstawić za pomocą encji.
 ```html
+Znaki o specjalnym znaczeniu w HTMLu: &lt; &gt; &amp;
+Twarda spacja (oddzielone nią wyrazy zawsze będą w jednej linii): do&nbsp;domu
 Greckie litery: &alpha; &beta; &gamma;
 Symbole matematyczne: &radic; &int; &sum; &times;
 Litery z akcentami: &eacute; &egrave; &ecirc; &euml;
-Znaki o specjalnym znaczeniu w HTMLu: &lt; &gt; &amp;
 Strzałki: &larr; &rarr; &uarr; &darr;
 ```
 Więcej ciekawych znaków [tutaj](https://dev.w3.org/html5/html-author/charref).
