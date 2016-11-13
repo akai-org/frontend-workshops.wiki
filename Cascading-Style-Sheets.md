@@ -92,7 +92,7 @@ W podobny sposób możemy wykorzystać inne atrybuty:
 ```
 
 ### Marginesy
-Aby poprawić czytelność strony stosuje się marginesy:
+Aby poprawić czytelność strony stosuje się marginesy - zewnętrzne :
 ```css
   margin-top: 25px; 
   margin-left: 10px;
