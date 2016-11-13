@@ -33,7 +33,7 @@ Zapisujemy zmiany. Tak przygotowany plik możemy uruchomić w przeglądarce.
 
 ### Sekcja nagłówkowa
 
-Niestety, natknęliśmy się na problem - brak polskich znaków. by temu zaradzi, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
+Niestety, natknęliśmy się na problem - brak polskich znaków. by temu zaradzić, musimy poinformować przeglądarkę, z jakiego kodowania znaków chcemy korzystać.
 ```html
 <meta charset=“utf-8”>
 ```
@@ -81,16 +81,16 @@ Stronę budujemy z tagów o różnych właściwościach i przeznaczeniach.
 ```html
 <p>Lorem ipsum ...</p>
 ```
-Interpreter HTML domyślnie ignoruje niektóre znaki, takie jak przełamanie lini, dlatego efektem tego kodu:
+Interpreter HTML domyślnie ignoruje niektóre znaki, takie jak przełamanie linii, dlatego efektem tego kodu:
 ```html
 <p>
   Pierwsza linijka
   Druga linijka
 </p>
 ```
-będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie tagu przełamania lini:
+będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie tagu przełamania linii:
 
-#### Przełamanie lini
+#### Przełamanie linii
 ```html
 <br> 
 <!-- lub !-->
@@ -127,12 +127,6 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 </div>
 ```
 
-### Atrybuty
-```html
-<div id="header"></div>
-<div class="blue"></div>
-```
-
 #### Obrazek
 ```html
 <img src="obrazek.jpg" alt="Informacja o tym co znajduje się na obrazku" />
@@ -143,16 +137,24 @@ będzie: `Pierwsza linijka Druga linijka`. Najprostszym sposobem będzie dodanie
 <a href="www.google.com" title="Google">Kliknij tutaj aby przejść na stronę główną Google.com</a>
 ```
 
+### Atrybuty
+Każdy znacznik ma swój zestaw atrybutów, które określają jego właściwości.
+Szczególnymi atrybutami, dostępnymi w każdym tagu są: klasa (`class`) i identyfikator (`id`).
+```html
+<div id="header"></div>
+<div class="blue"></div>
+```
+
 ### Kolejne przydatne tagi
 
 #### Wyróżnianie tekstu
 ```html
 <strong>Pogrubiony tekst</strong>
-<!-- Kiedyś: !-->
+<!-- Kiedyś: -->
 <b>Pogrubiony tekst</b>
 
 <em>Kursywa</em>
-<!-- Kiedyś: !-->
+<!-- Kiedyś: -->
 <i>Kursywa</i>
 
 <u>Podkreślenie</u>
@@ -181,7 +183,7 @@ Podobnie działa tag `<dfn>`, który wykorzystuje się do załączania definicji
   Oto jest pytanie...
 </blockquote>
 
-<!-- Cytat otoczony cudzysłowem !-->
+<!-- Cytat otoczony cudzysłowem -->
 <q cite="http://akai.org.pl">
   Programować, albo nie programować <br />
   Oto jest pytanie...
