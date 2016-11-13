@@ -90,3 +90,12 @@ W podobny sposób możemy wykorzystać inne atrybuty:
    color: red;
 }
 ```
+
+### Marginesy
+Aby poprawić czytelność strony stosuje się marginesy:
+```css
+  margin-top: 25px; 
+  margin-left: 10px;
+  margin-right: 15px;
+  margin-bottom: 30px;
+```
