@@ -48,10 +48,10 @@ Roboty sprawdzając ten tag chcą uzyskać dwie informacje:
 ```
 
 ### Dodatkowe
+#### Kolor belki tytułowej, np. w Chrome na Androidzie
 ```html
 <meta name=”theme-color” content=”#880000”>
 ```
-Kolor belki tytułowej, np. w Chrome na Androidzie
 
 [Open Graph Protocol](http://ogp.me/) - wyświetla odpowiednie informacje ze strony po udostępnieniu jej na Facebooku
 
