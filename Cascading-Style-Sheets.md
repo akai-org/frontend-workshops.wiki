@@ -92,7 +92,7 @@ W podobny sposób możemy wykorzystać inne atrybuty:
 ```
 
 ### Marginesy
-![](https://raw.githubusercontent.com/akai-org/frontend-workshops/master/docs/MarginBorderPaddingContent.png)
+![Box model](https://www.w3.org/TR/CSS2/images/boxdim.png)
 Aby poprawić czytelność strony stosuje się marginesy:
 ```css
 div {
@@ -116,5 +116,17 @@ div {
   padding-left: 10px;
   padding-right: 15px;
   padding-bottom: 30px;
+}
+```
+
+### Właściwości tekstu
+Przydatne właściwości do stylowania tekstu:
+```css
+article {
+  color: red; /* kolor tekstu */
+  letter-spacing: 5px; /* odstępy między literami */
+  text-align: center; /* wyrównanie tekstu - left, right, center, justify */
+  text-decoration: underline; /* dekoracja tekstu: none, underline, overline, line through, blink */
+  text-transform: uppercase; /* transformacje tekstu - none, capitalize, lowercase, uppercase */
 }
 ```
