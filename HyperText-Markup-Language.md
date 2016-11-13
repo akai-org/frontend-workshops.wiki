@@ -215,16 +215,20 @@ Jeśli chcemy uwzględnić wielokrotne spacje, przełamania linii i wcięcia, mo
 ### Znaki specjalne
 Na stronach internetowych możemy korzystać ze wszystkich znaków kodowanych w UTF-8.
 Kilka przykładowych: ✶ ⨻ 𝔸
-Nie jest dobrą praktyką przekopiowywać je stąd bezpośrednio do pliku zamiast tego ten sam efekt uzyskamy przy użyciu znaku `&`:
+Nie jest dobrą praktyką przekopiowywać je stąd bezpośrednio do pliku. Ten sam efekt uzyskamy, wpisując tzw. encje (ang. _entities_), czyli kody zaczynające się od `&`. Zauważ, że znak & też trzeba wstawić za pomocą encji.
 ```html
-Kilka przykładów: &sext; &tritime; &Aopf;
+Greckie litery: &alpha; &beta; &gamma;
+Symbole matematyczne: &radic; &int; &sum; &times;
+Litery z akcentami: &eacute; &egrave; &ecirc; &euml;
+Znaki o specjalnym znaczeniu w HTMLu: &lt; &gt; &amp;
+Strzałki: &larr; &rarr; &uarr; &darr;
 ```
 Więcej ciekawych znaków [tutaj](https://dev.w3.org/html5/html-author/charref).
 
 ### Komentarze w kodzie HTML
 Zawartość tego *magicznego* tagu jest ignorowana przez interpreter przeglądarki.
 ```html
-<!-- Twój komentarz !-->
+<!-- Twój komentarz -->
 ```
 Uwaga! Komentarze w kodzie HTML nie są ukryte przed odwiedzającymi - będą widoczne po wybraniu opcji `pokaż źródło`.
 
