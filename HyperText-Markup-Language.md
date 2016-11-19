@@ -37,7 +37,7 @@ Niestety natknęliśmy się na problem: brak polskich znaków. Aby temu zaradzi�
 ```html
 <meta charset="utf-8">
 ```
-[Więcej o tagach meta](Tagi meta)
+[Więcej o tagach meta](Tagi--meta)
 
 ### Ciało strony
 Stronę budujemy z tagów o różnych właściwościach i przeznaczeniach.
