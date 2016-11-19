@@ -6,3 +6,7 @@
 - [HyperText Markup Language](HyperText Markup Language) - struktura i informacje
 - [Cascading Style Sheets](Cascading Style Sheets) - wygląd
 - [Prezentacja](https://docs.google.com/presentation/d/1FvLr3HQ25jBtYjb3V-Ya2jNiFPcHqekoX6NX78lxVe8/pub?start=false&loop=false&delayms=30000)
+- [Zadania](https://github.com/akai-org/frontend-workshops/wiki/Zadania)
+
+# Workshop #2
+soon
