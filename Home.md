@@ -10,4 +10,4 @@
 - [Kod przedstawiony na spotkaniu](https://github.com/akai-org/frontend-workshops/raw/master/docs/LiveCoding%231.zip)
 
 # Workshop #2
-soon
+- [Prezentacja](https://akai-org.github.io/frontend-workshops/docs/prezentacja2)
